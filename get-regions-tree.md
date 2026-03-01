@@ -1,7 +1,4 @@
----
-title: /getRegionsTree — Дерево регионов · Yandex Wordstat PHP SDK
-description: Эндпоинт /getRegionsTree возвращает иерархическое дерево регионов Яндекса с их ID для использования в фильтрах.
----
+# /getRegionsTree — Дерево регионов · Yandex Wordstat PHP SDK
 
 Эндпоинт `/getRegionsTree` возвращает полное иерархическое дерево регионов Яндекса. Используется для получения ID регионов, которые затем можно передавать в параметрах `regions` запросов `/topRequests` и `/dynamics`.
 

@@ -1,8 +1,4 @@
----
-title: REST API · Yandex Wordstat PHP SDK
-description: >-
-  Обзор REST API Яндекс Wordstat: установка, аутентификация и быстрый старт.
----
+# REST API · Yandex Wordstat PHP SDK
 
 REST API Яндекс Wordstat предоставляет интерфейс для получения статистики поисковых запросов. Доступные эндпоинты:
 
